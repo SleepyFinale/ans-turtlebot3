@@ -38,10 +38,10 @@ After editing anything under `src/`, rebuild on the Pi: `./scripts/build/rebuild
 
 | Robot  | Tailscale (preferred) | Azure hotspot         | Robot ROS domain |
 | ------ | --------------------- | --------------------- | ---------------- |
-| Blinky | `blinky@blinky`       | `blinky@172.20.10.13` | 5  |
-| Pinky  | `pinky@pinky`         | `pinky@172.20.10.14`  | 22 |
-| Inky   | `inky@inky`           | `inky@172.20.10.15`   | 19 |
-| Clyde  | `clyde@clyde`         | `clyde@172.20.10.16`  | 80 |
+| Blinky | `blinky@blinky`       | `blinky@172.20.10.13` | 5                |
+| Pinky  | `pinky@pinky`         | `pinky@172.20.10.14`  | 22               |
+| Inky   | `inky@inky`           | `inky@172.20.10.15`   | 19               |
+| Clyde  | `clyde@clyde`         | `clyde@172.20.10.16`  | 80               |
 
 On boot the Pi tries **TAMU_WiFi** (WPA Enterprise, DHCP) first, then the **Azure** hotspot. Tailscale gives the same name on either network. Hardware: TurtleBot3 Burger, Raspberry Pi 4, Ubuntu Server 22.04, ROS 2 Humble. Inky also has a stereo camera pair and no ultrasonics (`config/sensors/inky.yaml`, `config/stereo/inky.yaml`).
 
