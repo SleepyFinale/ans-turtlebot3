@@ -122,7 +122,7 @@ run_check() {
   if [ -f "$WORKSPACE_DIR/config/sensors/$user_name.yaml" ]; then
     report ok "hardware list config/sensors/$user_name.yaml"
   else
-    report warn "no config/sensors/$user_name.yaml: defaults assume an ultrasonic sensor is fitted"
+    report warn "no config/sensors/$user_name.yaml: defaults assume ultrasonic sensors (fine if fitted)"
   fi
 
   echo
